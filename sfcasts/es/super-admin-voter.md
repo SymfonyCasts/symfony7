@@ -84,12 +84,11 @@ esas constantes de `AuthenticatedVoter`. `IS_AUTHENTICATED`... `IS_AUTHENTICATED
 Uno, dos, tres, cuatro, cinco, seis... y por aquí, uno, dos, tres, cuatro, cinco, seis.
 ¡Genial, los tienes todos!
 
-Ahora, en lugar de devolver « `true` » en « `supports()` », devuelve
-«`!in_array($attribute, self::EXCLUSIONS, true)` »:
+Ahora, en lugar de devolver `true` en `supports()`, devuelve `!in_array($attribute, self::EXCLUSIONS, true)`:
 
 [[[ code('d0ae9f9f2f') ]]]
 
-Ahora este votante nunca se ejecutará cuando comprobemos si hay alguno de esos atributos.
+Este votante ya nunca se ejecutará cuando comprobemos si hay alguno de esos atributos.
 
 ***CAUTION
 Aquí hay un error: `supports()` también devuelve `true` para los atributos de `Expression` (ya que se pueden convertir en cadenas), por lo que un superadministrador supera todas las reglas de `allow_if`
@@ -103,7 +102,7 @@ protected function supports(mixed $attribute, mixed $subject): bool
 ```
 ***
 
-Tu app puede diferir en ciertos aspectos; quizá tengas otros roles o permisos
+Tu app puede diferir en algunos aspectos; quizá tengas otros roles o permisos
 sobre los que no quieras que el superadministrador tenga que decidir. Si es así, solo tienes que añadirlos
 a esta lista.
 
