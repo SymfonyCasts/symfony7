@@ -39,8 +39,7 @@ la suplantación. A continuación, activa CSRF con `enable_csrf: true`:
 ## La función `impersonation_button()` 
 
 Como ahora se trata de una petición POST con CSRF, necesitamos un formulario. Y al igual que la
-función Twig ``logout_button()` ` del capítulo anterior, ahora también hay una
-función ``impersonation_button()` `.
+función Twig `logout_button()` del capítulo anterior, ahora también existe `impersonation_button()`.
 
 Abre `templates/user_admin/index.html.twig` y desplázate hacia abajo hasta donde mostramos el
 enlace de suplantación. Estamos usando el `impersonation_path()` original para el enlace «cambiar a».
