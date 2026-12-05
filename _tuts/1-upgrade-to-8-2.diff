@@ -25,7 +25,7 @@ index 29ea244..8d7580b 100644
              "mercure-turbo-stream": {
                  "enabled": false,
 diff --git a/composer.json b/composer.json
-index e40d533..d9d78ce 100644
+index d193d49..7c357ee 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -1,7 +1,7 @@
@@ -107,7 +107,7 @@ index e40d533..d9d78ce 100644
          },
          "allow-plugins": {
              "php-http/discovery": true,
-@@ -103,7 +103,7 @@
+@@ -108,7 +108,7 @@
      "extra": {
          "symfony": {
              "allow-contrib": false,
@@ -117,15 +117,15 @@ index e40d533..d9d78ce 100644
          }
      }
 diff --git a/composer.lock b/composer.lock
-index ea052b6..f3f3c63 100644
+index 31027dc..cf3b586 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,41 +4,43 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "df6f5c16a436782ea7e4b8597b31fa10",
-+    "content-hash": "96233f1acbce134bf43565226b728e9f",
+-    "content-hash": "3792c8a3e4503e324bc7c24bb16bd6ed",
++    "content-hash": "423e73ac8fde0c27b745935caab85a07",
      "packages": [
          {
              "name": "babdev/pagerfanta-bundle",
