@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 5bf75eb..bd1af62 100644
+index 369bb22..ac09457 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -12,6 +12,7 @@
@@ -10,7 +10,7 @@ index 5bf75eb..bd1af62 100644
          "symfony/runtime": "7.0.*",
          "symfony/twig-bundle": "7.0.*",
          "symfony/yaml": "7.0.*",
-@@ -69,5 +70,10 @@
+@@ -74,5 +75,10 @@
              "allow-contrib": false,
              "require": "7.0.*"
          }
@@ -22,15 +22,15 @@ index 5bf75eb..bd1af62 100644
      }
  }
 diff --git a/composer.lock b/composer.lock
-index 1f05fb8..d5a18f0 100644
+index ffeea34..bdce8ce 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,8 +4,109 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "17b1f6e428830c7ed65f6f98c8f38cbd",
-+    "content-hash": "a31c65f2945550bf001ecf0809587a8a",
+-    "content-hash": "f883e29c88e747dd86a5ed596a9e089e",
++    "content-hash": "1ca35c6907f3a0dddfdc4b0160948a17",
      "packages": [
 +        {
 +            "name": "monolog/monolog",

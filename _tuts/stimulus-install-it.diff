@@ -51,7 +51,7 @@ index 0000000..e847027
 +    }
 +}
 diff --git a/composer.json b/composer.json
-index c5f3086..dca24a9 100644
+index 5186dff..924b720 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -21,6 +21,7 @@
@@ -63,15 +63,15 @@ index c5f3086..dca24a9 100644
          "symfony/yaml": "7.0.*",
          "symfonycasts/tailwind-bundle": "^0.7.1",
 diff --git a/composer.lock b/composer.lock
-index e71abda..010d2dc 100644
+index 1440111..d636098 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "82c3a2ac072af684daac2ac6d4e6ef70",
-+    "content-hash": "9e544eed8b8511d39a800b160848f19e",
+-    "content-hash": "89d4624c873687230809094a31f19f84",
++    "content-hash": "2e85feec688779114c76da57ea19dbea",
      "packages": [
          {
              "name": "composer/semver",

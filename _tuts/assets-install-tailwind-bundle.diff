@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 0adce38..c5f3086 100644
+index 453b4f7..5186dff 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -23,6 +23,7 @@
@@ -11,15 +11,15 @@ index 0adce38..c5f3086 100644
          "twig/twig": "^2.12|^3.0"
      },
 diff --git a/composer.lock b/composer.lock
-index 95fb63a..e71abda 100644
+index 9914e45..1440111 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "aa313327f9864cc45bf1c587fd61978f",
-+    "content-hash": "82c3a2ac072af684daac2ac6d4e6ef70",
+-    "content-hash": "42008936961be1c204b96253c2fa9b9a",
++    "content-hash": "89d4624c873687230809094a31f19f84",
      "packages": [
          {
              "name": "composer/semver",

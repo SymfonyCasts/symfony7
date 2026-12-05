@@ -31,7 +31,7 @@ index 0000000..3788194
 +    ->setFinder($finder)
 +;
 diff --git a/composer.json b/composer.json
-index d5a7b55..4ce15f6 100644
+index 398d48b..7be94ef 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -7,6 +7,7 @@
@@ -52,15 +52,15 @@ index d5a7b55..4ce15f6 100644
          "platform": {
              "php": "8.3"
 diff --git a/composer.lock b/composer.lock
-index 0dfd943..2840c28 100644
+index 53a2155..d86a140 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,8 +4,60 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "da870741ae89b839db3d5ee191c23d07",
-+    "content-hash": "8310a58bb9e33111fdbae201f34e9747",
+-    "content-hash": "f6c23146a7d4a58da85a2bee8eb48306",
++    "content-hash": "ddb4ff6c5dbc897eb015ac2aec7858de",
      "packages": [
 +        {
 +            "name": "php-cs-fixer/shim",

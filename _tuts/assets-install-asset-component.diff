@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index ba56a06..0adce38 100644
+index 2fb37d2..453b4f7 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -10,6 +10,7 @@
@@ -11,15 +11,15 @@ index ba56a06..0adce38 100644
          "symfony/console": "7.0.*",
          "symfony/dotenv": "7.0.*",
 diff --git a/composer.lock b/composer.lock
-index dc4df5a..95fb63a 100644
+index 0635c65..9914e45 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "1330342e8b87cff82e76913e495f9df6",
-+    "content-hash": "aa313327f9864cc45bf1c587fd61978f",
+-    "content-hash": "29e1f1094cf9d2b0e190c2f2e0c314cd",
++    "content-hash": "42008936961be1c204b96253c2fa9b9a",
      "packages": [
          {
              "name": "composer/semver",

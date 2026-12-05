@@ -36,7 +36,7 @@ index 0000000..dd6181a
 +    background-color: skyblue;
 +}
 diff --git a/composer.json b/composer.json
-index 9be028d..ba56a06 100644
+index e985613..2fb37d2 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -10,6 +10,7 @@
@@ -47,7 +47,7 @@ index 9be028d..ba56a06 100644
          "symfony/console": "7.0.*",
          "symfony/dotenv": "7.0.*",
          "symfony/flex": "^2",
-@@ -58,7 +59,8 @@
+@@ -63,7 +64,8 @@
      "scripts": {
          "auto-scripts": {
              "cache:clear": "symfony-cmd",
@@ -58,15 +58,15 @@ index 9be028d..ba56a06 100644
          "post-install-cmd": [
              "@auto-scripts"
 diff --git a/composer.lock b/composer.lock
-index 8df0eeb..dc4df5a 100644
+index 35fe95d..0635c65 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,8 +4,89 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "f7742a3cc85c9638207c6451c3da7428",
-+    "content-hash": "1330342e8b87cff82e76913e495f9df6",
+-    "content-hash": "ec62262206713e8b74d45d0cfbbb2cee",
++    "content-hash": "29e1f1094cf9d2b0e190c2f2e0c314cd",
      "packages": [
 +        {
 +            "name": "composer/semver",
