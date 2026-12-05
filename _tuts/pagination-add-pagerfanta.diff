@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 5e9db43..744f4bd 100644
+index f1fba98..4e89d7a 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -7,11 +7,13 @@
@@ -17,15 +17,15 @@ index 5e9db43..744f4bd 100644
          "phpdocumentor/reflection-docblock": "^5.3",
          "phpstan/phpdoc-parser": "^1.25",
 diff --git a/composer.lock b/composer.lock
-index b0e7358..730108e 100644
+index eab6278..95c1348 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,8 +4,95 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "39f7f33909d2a06cc7c58fdfa98da2be",
-+    "content-hash": "df266eefc6dc879953fc41ec26c16c86",
+-    "content-hash": "3c3da28c1147c819dfaa02bd1f0fb083",
++    "content-hash": "793addd2a564485ed6c18490e3727caa",
      "packages": [
 +        {
 +            "name": "babdev/pagerfanta-bundle",
