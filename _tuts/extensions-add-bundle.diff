@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 4e89d7a..c83592d 100644
+index 3ad6aaf..e050a2b 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -17,6 +17,7 @@
@@ -11,15 +11,15 @@ index 4e89d7a..c83592d 100644
          "symfony/asset-mapper": "7.1.*",
          "symfony/console": "7.1.*",
 diff --git a/composer.lock b/composer.lock
-index 95c1348..b7f5dd5 100644
+index 47581c3..3221487 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "793addd2a564485ed6c18490e3727caa",
-+    "content-hash": "b6b55d65ef243d2ba36d50ba7b06a102",
+-    "content-hash": "0d8eb51d0bda4620780c024bf4a7c1fe",
++    "content-hash": "84d4b47a64832106ccbcd0aee0357476",
      "packages": [
          {
              "name": "babdev/pagerfanta-bundle",

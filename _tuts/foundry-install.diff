@@ -1,8 +1,8 @@
 diff --git a/composer.json b/composer.json
-index 2b2a509..f1fba98 100644
+index 19ecc2d..20af99c 100644
 --- a/composer.json
 +++ b/composer.json
-@@ -99,6 +99,7 @@
+@@ -100,6 +100,7 @@
          "symfony/debug-bundle": "7.1.*",
          "symfony/maker-bundle": "^1.52",
          "symfony/stopwatch": "7.1.*",
@@ -12,15 +12,15 @@ index 2b2a509..f1fba98 100644
      }
  }
 diff --git a/composer.lock b/composer.lock
-index ed534bc..eab6278 100644
+index cb82b50..d2489e8 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "e97445fca28dc4b02aaa118ded159eb3",
-+    "content-hash": "3c3da28c1147c819dfaa02bd1f0fb083",
+-    "content-hash": "4d9efed02bf4eb9fa9fd0b4d6f193f70",
++    "content-hash": "67b544efdfe95ab3067c9daa2001d118",
      "packages": [
          {
              "name": "composer/semver",
