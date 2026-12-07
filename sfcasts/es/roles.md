@@ -17,7 +17,7 @@ Dentro, al principio, añade `if (!$this->isGranted('ROLE_CAPTAIN'))`.
 Crear un rol es así de sencillo. No hace falta que lo registres en ningún sitio, ¡simplemente puedes
 empezar a usarlo! El único requisito es que, para que se reconozca como un rol, debe empezar por `ROLE_`.
 
-Dentro de ` `if``, escribe ` `throw $this->createAccessDeniedException('Only captains allowed!')``:
+Dentro de `if`, escribe `throw $this->createAccessDeniedException('Only captains allowed!')`:
 
 [[[ code('ad9767f3f7') ]]]
 
@@ -96,7 +96,7 @@ Ahora actualiza la página… el mismo error.
 
 ## `#[IsGranted]` Atributo de clase
 
-Nuestro ` `PartController` ` solo tiene un método de acción, pero si tuviéramos varios métodos que requirieran todos el mismo rol, podríamos
+Nuestro `PartController` solo tiene un método de acción, pero si tuviéramos varios métodos que requirieran todos el mismo rol, podríamos
 mover el atributo al nivel de la clase:
 
 [[[ code('cc4405f412') ]]]
@@ -106,7 +106,7 @@ Prueba eso… y actualiza la página otra vez… el mismo error. ¡Me encanta qu
 ## Panel «Security Profiler»
 
 Para ver con más detalle lo que pasa entre bastidores, abre el panel del perfilador de seguridad y haz clic en la
-pestaña «Decisión de acceso». La sección «Registro de decisiones de acceso» nos muestra todas las comprobaciones que se han realizado para esta
+pestaña «Access Decision». La sección «Access decision log» nos muestra todas las comprobaciones que se han realizado para esta
 petición. Podemos ver que se realizó una comprobación para `ROLE_CAPTAIN` y que se denegó.
 
 ## Añadir el rol
