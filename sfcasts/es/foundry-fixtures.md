@@ -22,7 +22,7 @@ Te darás cuenta de que nuestros valores por defecto están básicamente duplica
 capacidad de carga del `Freighter` y el alcance de los sensores del `Scout`.
 
 Podemos trasladar los valores predeterminados compartidos a la `StarshipFactory` y luego simplemente sobrescribir
-los valores específicos en la `FreighterFactory` y `ScoutFactory`.
+los valores específicos en `FreighterFactory` y `ScoutFactory`.
 
 Para ello, tenemos que replicar la estructura de herencia que tenemos con nuestras entidades
 para las fábricas de Foundry.
