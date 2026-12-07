@@ -116,7 +116,7 @@ favoritas: eliminar el código duplicado!
 
 00:02:05.596 --> 00:02:11.316 align:middle
 En FreighterFactory, pon extends StarshipFactory,
-y en el bloque de documentación,
+y en el dockblock,
 
 00:02:11.476 --> 00:02:14.866 align:middle
 cambia @extends por
