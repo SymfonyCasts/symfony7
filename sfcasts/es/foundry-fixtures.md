@@ -53,8 +53,8 @@ sobrescrito desde las subfábricas.
 
 ¡Es hora de hacer una de mis cosas favoritas: eliminar código duplicado!
 
-En ` `FreighterFactory``, ponlo así: ` `extends StarshipFactory``,
-y en el docblock, cambia ` `@extends` ` por ` `StarshipFactory<Freighter>``:
+En `FreighterFactory`, ponlo así: `extends StarshipFactory`,
+y en el docblock, cambia `@extends` por `StarshipFactory<Freighter>`:
 
 [[[ code('9df947dcad') ]]]
 
