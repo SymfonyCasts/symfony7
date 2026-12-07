@@ -21,8 +21,8 @@ volvemos a nuestro código, tenemos dos fábricas nuevas y relucientes.
 Te darás cuenta de que nuestros valores por defecto están básicamente duplicados, excepto la
 capacidad de carga del `Freighter` y el alcance de los sensores del `Scout`.
 
-Podemos trasladar los valores predeterminados compartidos a la « `StarshipFactory` » y luego simplemente sobrescribir
-los valores específicos en la « `FreighterFactory` » y la « `ScoutFactory` ».
+Podemos trasladar los valores predeterminados compartidos a la `StarshipFactory` y luego simplemente sobrescribir
+los valores específicos en la `FreighterFactory` y `ScoutFactory`.
 
 Para ello, tenemos que replicar la estructura de herencia que tenemos con nuestras entidades
 para las fábricas de Foundry.
@@ -38,15 +38,15 @@ usar nuestra plantilla:
 
 [[[ code('748965f26b') ]]]
 
-Ahora, cualquier subfábrica que extienda ` `StarshipFactory` ` puede especificar su propio
-tipo `Starship` para ` `T``, y tendrás autocompletado para ese tipo `Starship` cuando uses la fábrica.
+Ahora, cualquier subfábrica que extienda `StarshipFactory` puede especificar su propio
+tipo `Starship` para `T`, y tendrás autocompletado para ese tipo `Starship` cuando uses la fábrica.
 
 ***TIP
 Si usas herramientas de análisis estático como PHPStan, esto también les ayudará a entender mejor los tipos
 y a detectar cualquier problema relacionado con ellos.
 ***
 
-Además, como es abstracto, podemos prescindir del método ` `class()` `: siempre tendrá que ser
+Además, como es abstracto, podemos prescindir del método `class()`: siempre tendrá que ser
 sobrescrito desde las subfábricas.
 
 ## Modificando FreighterFactory y ScoutFactory
@@ -124,6 +124,6 @@ limitación de las superclases mapeadas, simplemente no es para lo que sirven. E
 para compartir propiedades y mapeos comunes entre entidades, no para realizar consultas a través de
 una jerarquía de entidades.
 
-¿No sería genial si pudiéramos seguir inyectando la clase « `StarshipRepository` » y que devolviera
+¿No sería genial si pudiéramos seguir inyectando la clase `StarshipRepository` y que devolviera
 tanto «Scouts» como «Freighters»? ¡Pues sí que podemos! Pero para ello, tenemos que usar un tipo diferente
 de herencia. ¡Eso a continuación!
